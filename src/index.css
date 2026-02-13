@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap');
+
+:root {
+  --color-blush: #f4c2c2;
+  --color-gold: #d4af37;
+  --color-ivory: #fff8f0;
+  --color-wine: #7b1e3a;
+  --color-beige-soft: #f0dfcf;
+  --color-beige-deep: #d1b59a;
+
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI',
+    sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: var(--color-ivory);
+  background:
+    radial-gradient(circle at 0% 0%, #3b1025 0, transparent 55%),
+    radial-gradient(circle at 100% 100%, #8b3a4f 0, transparent 55%),
+    linear-gradient(145deg, #10030c, #241018);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  scroll-behavior: smooth;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  color: var(--color-ivory);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: 'Playfair Display', 'Times New Roman', serif;
+  letter-spacing: 0.03em;
+}
+
+p,
+li,
+button,
+small,
+span {
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI',
+    sans-serif;
+  letter-spacing: 0.01em;
+}
